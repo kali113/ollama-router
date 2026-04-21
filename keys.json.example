@@ -1,0 +1,14 @@
+[
+  {
+    "key": "sk-cloud-key-1",
+    "session_limit_hours": 5,
+    "weekly_usage_budget": 100.0,
+    "enabled": true
+  },
+  {
+    "key": "sk-cloud-key-2",
+    "session_limit_hours": 5,
+    "weekly_usage_budget": 100.0,
+    "enabled": true
+  }
+]
